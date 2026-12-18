@@ -1,0 +1,9 @@
+Flask==3.0.3
+Flask-Cors==4.0.1
+PyJWT==2.9.0
+Werkzeug==3.0.4
+boto3==1.35.36
+python-dotenv==1.0.1
+gunicorn==23.0.0
+pytest==8.3.3
+moto==5.0.18
